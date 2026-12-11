@@ -1,0 +1,60 @@
+{
+ "run_id": "r-inc-T6-1",
+ "seq": 42,
+ "ts": "2026-12-11T10:15:03.120Z",
+ "type": "dispatch_committed",
+ "agent": "dispatcher",
+ "step": "dispatch:O30",
+ "attempt": 1,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "tool": null,
+ "trace_id": null,
+ "data": {
+  "order_id": "O30",
+  "vehicle_id": "T1",
+  "route": [
+   "L15",
+   "L20",
+   "L15",
+   "L10",
+   "L15",
+   "L16",
+   "L17",
+   "L22",
+   "L23",
+   "L22",
+   "L21"
+  ],
+  "stops": [
+   {
+    "location": "L20",
+    "action": "deliver",
+    "order_ids": [
+     "O4"
+    ]
+   },
+   {
+    "location": "L10",
+    "action": "deliver",
+    "order_ids": [
+     "O5"
+    ]
+   },
+   {
+    "location": "L23",
+    "action": "transfer",
+    "order_ids": [
+     "O30"
+    ]
+   },
+   {
+    "location": "L21",
+    "action": "deliver",
+    "order_ids": [
+     "O30"
+    ]
+   }
+  ]
+ }
+}

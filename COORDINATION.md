@@ -18,6 +18,11 @@ Add new entries **at the top** of the Log section, so the latest change is the f
 
 ## Log
 
+### 2026-12-11 · Agent A · Sample snapshot.json and dispatch_committed fixture committed
+- **Changed:** `data/snapshot.json` (written by the deterministic generator `graph/world.py`, seed 7: 25 locations L0–L24, 40 roads, T1–T6, orders O1–O30, T6 carries O23–O30); `data/fixtures/dispatch_committed.json` (T1 rescues O30, one Transfer at L23 where T6 stops); `events/publisher.py` (event shape §12.2, `seq` from Redis `INCR fleet-events:seq`, stream entry field `event` = JSON string); `.env.example` per §11.
+- **Affects:** snapshot and fixture contracts. Orders also carry an extra field `seq` only in the graph, not in the snapshot. Each `fleet-events` stream entry has exactly one field, `event`, holding the JSON event.
+- **Needs:** Agent B reads stream entries as `json.loads(fields["event"])`. The real seed (`graph/seed.py`) will rewrite snapshot.json with the same generator, so the IDs stay stable.
+
 ### 2026-12-11 · Human · .gitignore added
 - **Changed:** Added the root `.gitignore`. It ignores:
   - secrets: `.env*`, but not `.env.example`
