@@ -1,0 +1,45 @@
+# --- Secrets (commit .env.example only) ---
+.env
+.env.*
+!.env.example
+
+# --- Project-local tool installs (uv, Python, Dapr CLI/runtime, caches; see DEPENDENCIES.md) ---
+.tools/
+
+# --- Python dependencies and caches ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# --- Node dependencies and build output ---
+node_modules/
+web/dist/
+.vite/
+*.tsbuildinfo
+
+# --- Runtime state produced on this machine ---
+run/
+logs/
+*.log
+data/*.rl
+data/*.rl-*
+data/fleet.rl/
+.dapr/
+
+# --- Local infrastructure checkouts (e.g. Nasiko cloned for docker compose) ---
+nasiko/
+
+# --- Editor, OS and local agent settings ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/settings.local.json

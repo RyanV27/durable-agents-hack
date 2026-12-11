@@ -18,6 +18,17 @@ Add new entries **at the top** of the Log section, so the latest change is the f
 
 ## Log
 
+### 2026-12-11 · Human · .gitignore added
+- **Changed:** Added the root `.gitignore`. It ignores:
+  - secrets: `.env*`, but not `.env.example`
+  - Python and Node dependencies and build output
+  - runtime state: `run/`, `logs/`, Relate files in `data/`, `.dapr/`
+  - a local `nasiko/` checkout
+  - `.tools/`, the project-local uv, Python and Dapr installs listed in `DEPENDENCIES.md`, now untracked
+  - editor and OS files
+- **Affects:** PLAN.md §0 asked Agent A to create `.gitignore`; that step is now done. `uv.lock`, `package-lock.json`, `data/snapshot.json` and `data/fixtures/` stay tracked.
+- **Needs:** Agent A appends to `.gitignore` rather than replacing it. Any new runtime path goes in with a log entry.
+
 ### 2026-12-11 · Human · PLAN.md replaces INITIAL_PLAN.md
 - **Changed:** Added `PLAN.md`, the new handoff, and `docs/adr/0001`–`0003`. Marked `INITIAL_PLAN.md` superseded. Repointed CLAUDE.md and AGENTS.md.
 - **Affects:** Every contract. Biggest changes:
