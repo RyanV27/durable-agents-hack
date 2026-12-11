@@ -42,6 +42,7 @@ A change confined to your own folders that nobody else relies on needs no entry.
 
 ## Working rules
 - Stay inside the folders `PLAN.md` §0 "Ownership" gives your agent. `COORDINATION.md` is shared. `PLAN.md`, `GLOSSARY.md` and `docs/adr/` belong to the human, so propose changes to them through the log.
+- Load the project-local tools in every new shell before running anything: `. .\env.ps1` in PowerShell, or `source env.sh` in bash. They put uv, Python 3.12 and the Dapr CLI from `.tools/` on PATH. Install anything new into the project (`uv add`, `npm install` in `web/`) and record it in `DEPENDENCIES.md`.
 - The dev machine is Windows. Write scripts as `scripts/*.py`, run with `uv run python scripts/<name>.py`, so they also work on macOS and Linux.
 - Keep secrets in `.env` only. Commit `.env.example` with empty values.
 - `CLAUDE.md` and `AGENTS.md` are identical copies, one for Claude Code and one for opencode. Edit both in the same commit.
