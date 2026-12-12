@@ -19,7 +19,7 @@ source env.sh
 | Dapr CLI 1.19.1 | `.tools/dapr-cli/` | release zip from github.com/dapr/cli |
 | Dapr runtime 1.19.3 (daprd, config.yaml, default components) | `.tools/dapr-runtime/.dapr/` | `dapr init --runtime-path .tools/dapr-runtime`; `env.sh` sets `DAPR_RUNTIME_PATH` so the CLI finds it |
 | npm cache | `.tools/npm-cache/` | `npm_config_cache` in `env.sh` |
-| Front-end packages (later) | `web/node_modules/` | `npm install` in `web/` |
+| Front-end packages: react 19, react-dom 19, vite 8, @vitejs/plugin-react, typescript, @types/*, oxlint (create-vite react-ts template; no extras) | `web/node_modules/` | `npm install` in `web/` |
 
 ## Installed outside the project (could not be avoided)
 

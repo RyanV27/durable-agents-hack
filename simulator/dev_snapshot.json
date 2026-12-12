@@ -1,0 +1,701 @@
+{
+ "sim_start_min": 480,
+ "locations": [
+  {
+   "id": "L0",
+   "x": 100,
+   "y": 150
+  },
+  {
+   "id": "L1",
+   "x": 300,
+   "y": 150
+  },
+  {
+   "id": "L2",
+   "x": 500,
+   "y": 150
+  },
+  {
+   "id": "L3",
+   "x": 700,
+   "y": 150
+  },
+  {
+   "id": "L4",
+   "x": 900,
+   "y": 150
+  },
+  {
+   "id": "L5",
+   "x": 100,
+   "y": 383
+  },
+  {
+   "id": "L6",
+   "x": 300,
+   "y": 383
+  },
+  {
+   "id": "L7",
+   "x": 500,
+   "y": 383
+  },
+  {
+   "id": "L8",
+   "x": 700,
+   "y": 383
+  },
+  {
+   "id": "L9",
+   "x": 900,
+   "y": 383
+  },
+  {
+   "id": "L10",
+   "x": 100,
+   "y": 616
+  },
+  {
+   "id": "L11",
+   "x": 300,
+   "y": 616
+  },
+  {
+   "id": "L12",
+   "x": 500,
+   "y": 616
+  },
+  {
+   "id": "L13",
+   "x": 700,
+   "y": 616
+  },
+  {
+   "id": "L14",
+   "x": 900,
+   "y": 616
+  },
+  {
+   "id": "L15",
+   "x": 100,
+   "y": 849
+  },
+  {
+   "id": "L16",
+   "x": 300,
+   "y": 849
+  },
+  {
+   "id": "L17",
+   "x": 500,
+   "y": 849
+  },
+  {
+   "id": "L18",
+   "x": 700,
+   "y": 849
+  },
+  {
+   "id": "L19",
+   "x": 900,
+   "y": 849
+  }
+ ],
+ "roads": [
+  {
+   "from": "L0",
+   "to": "L1",
+   "km": 4.0
+  },
+  {
+   "from": "L0",
+   "to": "L5",
+   "km": 6.0
+  },
+  {
+   "from": "L1",
+   "to": "L2",
+   "km": 3.0
+  },
+  {
+   "from": "L1",
+   "to": "L6",
+   "km": 5.0
+  },
+  {
+   "from": "L2",
+   "to": "L3",
+   "km": 4.5
+  },
+  {
+   "from": "L2",
+   "to": "L7",
+   "km": 4.0
+  },
+  {
+   "from": "L3",
+   "to": "L4",
+   "km": 6.0
+  },
+  {
+   "from": "L3",
+   "to": "L8",
+   "km": 4.0
+  },
+  {
+   "from": "L4",
+   "to": "L9",
+   "km": 5.0
+  },
+  {
+   "from": "L5",
+   "to": "L6",
+   "km": 2.0
+  },
+  {
+   "from": "L5",
+   "to": "L10",
+   "km": 4.0
+  },
+  {
+   "from": "L6",
+   "to": "L7",
+   "km": 6.0
+  },
+  {
+   "from": "L6",
+   "to": "L11",
+   "km": 3.0
+  },
+  {
+   "from": "L7",
+   "to": "L8",
+   "km": 5.0
+  },
+  {
+   "from": "L7",
+   "to": "L12",
+   "km": 2.0
+  },
+  {
+   "from": "L8",
+   "to": "L9",
+   "km": 4.0
+  },
+  {
+   "from": "L8",
+   "to": "L13",
+   "km": 5.5
+  },
+  {
+   "from": "L9",
+   "to": "L14",
+   "km": 3.0
+  },
+  {
+   "from": "L10",
+   "to": "L11",
+   "km": 5.0
+  },
+  {
+   "from": "L10",
+   "to": "L15",
+   "km": 2.0
+  },
+  {
+   "from": "L11",
+   "to": "L12",
+   "km": 4.0
+  },
+  {
+   "from": "L11",
+   "to": "L16",
+   "km": 6.0
+  },
+  {
+   "from": "L12",
+   "to": "L13",
+   "km": 3.0
+  },
+  {
+   "from": "L12",
+   "to": "L17",
+   "km": 5.0
+  },
+  {
+   "from": "L13",
+   "to": "L14",
+   "km": 2.0
+  },
+  {
+   "from": "L13",
+   "to": "L18",
+   "km": 3.0
+  },
+  {
+   "from": "L14",
+   "to": "L19",
+   "km": 6.0
+  },
+  {
+   "from": "L15",
+   "to": "L16",
+   "km": 3.0
+  },
+  {
+   "from": "L16",
+   "to": "L17",
+   "km": 3.0
+  },
+  {
+   "from": "L17",
+   "to": "L18",
+   "km": 3.5
+  },
+  {
+   "from": "L18",
+   "to": "L19",
+   "km": 4.0
+  }
+ ],
+ "vehicles": [
+  {
+   "id": "T1",
+   "color": "#1f77b4",
+   "capacity_kg": 500,
+   "driver": {
+    "id": "D1",
+    "shift_end_min": 1080,
+    "certified_for": [
+     "general",
+     "chilled"
+    ]
+   },
+   "route": [
+    "L7",
+    "L6",
+    "L5",
+    "L10",
+    "L15",
+    "L16"
+   ],
+   "stops": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6"
+   ]
+  },
+  {
+   "id": "T2",
+   "color": "#2ca02c",
+   "capacity_kg": 450,
+   "driver": {
+    "id": "D2",
+    "shift_end_min": 1020,
+    "certified_for": [
+     "general",
+     "hazmat"
+    ]
+   },
+   "route": [
+    "L7",
+    "L2",
+    "L1",
+    "L0"
+   ],
+   "stops": [
+    "O7",
+    "O8",
+    "O9",
+    "O10",
+    "O11"
+   ]
+  },
+  {
+   "id": "T3",
+   "color": "#9467bd",
+   "capacity_kg": 160,
+   "driver": {
+    "id": "D3",
+    "shift_end_min": 1080,
+    "certified_for": [
+     "general"
+    ]
+   },
+   "route": [
+    "L7",
+    "L8",
+    "L9",
+    "L4",
+    "L3"
+   ],
+   "stops": [
+    "O12",
+    "O13",
+    "O14",
+    "O15"
+   ]
+  },
+  {
+   "id": "T4",
+   "color": "#ff7f0e",
+   "capacity_kg": 500,
+   "driver": {
+    "id": "D4",
+    "shift_end_min": 1080,
+    "certified_for": [
+     "general",
+     "chilled",
+     "hazmat"
+    ]
+   },
+   "route": [
+    "L7",
+    "L12",
+    "L17",
+    "L16"
+   ],
+   "stops": [
+    "O16",
+    "O17",
+    "O18",
+    "O19"
+   ]
+  },
+  {
+   "id": "T5",
+   "color": "#8c564b",
+   "capacity_kg": 400,
+   "driver": {
+    "id": "D5",
+    "shift_end_min": 720,
+    "certified_for": [
+     "general",
+     "chilled"
+    ]
+   },
+   "route": [
+    "L7",
+    "L8",
+    "L13",
+    "L14",
+    "L19"
+   ],
+   "stops": [
+    "O20",
+    "O21",
+    "O22",
+    "O23"
+   ]
+  },
+  {
+   "id": "T6",
+   "color": "#d62728",
+   "capacity_kg": 500,
+   "driver": {
+    "id": "D6",
+    "shift_end_min": 1080,
+    "certified_for": [
+     "general",
+     "chilled",
+     "hazmat"
+    ]
+   },
+   "route": [
+    "L7",
+    "L2",
+    "L3",
+    "L8",
+    "L13",
+    "L18",
+    "L17",
+    "L16"
+   ],
+   "stops": [
+    "O24",
+    "O25",
+    "O26",
+    "O27",
+    "O28",
+    "O29",
+    "O30"
+   ]
+  }
+ ],
+ "orders": [
+  {
+   "id": "O1",
+   "location": "L6",
+   "vehicle": "T1",
+   "priority": 2,
+   "weight_kg": 77,
+   "cargo": "general",
+   "window_end_min": 613
+  },
+  {
+   "id": "O2",
+   "location": "L5",
+   "vehicle": "T1",
+   "priority": 3,
+   "weight_kg": 114,
+   "cargo": "general",
+   "window_end_min": 626
+  },
+  {
+   "id": "O3",
+   "location": "L5",
+   "vehicle": "T1",
+   "priority": 1,
+   "weight_kg": 41,
+   "cargo": "general",
+   "window_end_min": 639
+  },
+  {
+   "id": "O4",
+   "location": "L10",
+   "vehicle": "T1",
+   "priority": 2,
+   "weight_kg": 78,
+   "cargo": "general",
+   "window_end_min": 652
+  },
+  {
+   "id": "O5",
+   "location": "L15",
+   "vehicle": "T1",
+   "priority": 3,
+   "weight_kg": 115,
+   "cargo": "general",
+   "window_end_min": 665
+  },
+  {
+   "id": "O6",
+   "location": "L16",
+   "vehicle": "T1",
+   "priority": 1,
+   "weight_kg": 42,
+   "cargo": "general",
+   "window_end_min": 678
+  },
+  {
+   "id": "O7",
+   "location": "L2",
+   "vehicle": "T2",
+   "priority": 2,
+   "weight_kg": 79,
+   "cargo": "general",
+   "window_end_min": 691
+  },
+  {
+   "id": "O8",
+   "location": "L1",
+   "vehicle": "T2",
+   "priority": 3,
+   "weight_kg": 116,
+   "cargo": "general",
+   "window_end_min": 704
+  },
+  {
+   "id": "O9",
+   "location": "L1",
+   "vehicle": "T2",
+   "priority": 1,
+   "weight_kg": 43,
+   "cargo": "general",
+   "window_end_min": 717
+  },
+  {
+   "id": "O10",
+   "location": "L0",
+   "vehicle": "T2",
+   "priority": 2,
+   "weight_kg": 80,
+   "cargo": "general",
+   "window_end_min": 730
+  },
+  {
+   "id": "O11",
+   "location": "L0",
+   "vehicle": "T2",
+   "priority": 3,
+   "weight_kg": 117,
+   "cargo": "general",
+   "window_end_min": 743
+  },
+  {
+   "id": "O12",
+   "location": "L8",
+   "vehicle": "T3",
+   "priority": 1,
+   "weight_kg": 44,
+   "cargo": "general",
+   "window_end_min": 756
+  },
+  {
+   "id": "O13",
+   "location": "L9",
+   "vehicle": "T3",
+   "priority": 2,
+   "weight_kg": 81,
+   "cargo": "general",
+   "window_end_min": 769
+  },
+  {
+   "id": "O14",
+   "location": "L4",
+   "vehicle": "T3",
+   "priority": 3,
+   "weight_kg": 118,
+   "cargo": "general",
+   "window_end_min": 602
+  },
+  {
+   "id": "O15",
+   "location": "L3",
+   "vehicle": "T3",
+   "priority": 1,
+   "weight_kg": 45,
+   "cargo": "general",
+   "window_end_min": 615
+  },
+  {
+   "id": "O16",
+   "location": "L12",
+   "vehicle": "T4",
+   "priority": 2,
+   "weight_kg": 82,
+   "cargo": "general",
+   "window_end_min": 628
+  },
+  {
+   "id": "O17",
+   "location": "L17",
+   "vehicle": "T4",
+   "priority": 3,
+   "weight_kg": 119,
+   "cargo": "chilled",
+   "window_end_min": 641
+  },
+  {
+   "id": "O18",
+   "location": "L16",
+   "vehicle": "T4",
+   "priority": 1,
+   "weight_kg": 46,
+   "cargo": "general",
+   "window_end_min": 654
+  },
+  {
+   "id": "O19",
+   "location": "L16",
+   "vehicle": "T4",
+   "priority": 2,
+   "weight_kg": 83,
+   "cargo": "hazmat",
+   "window_end_min": 667
+  },
+  {
+   "id": "O20",
+   "location": "L13",
+   "vehicle": "T5",
+   "priority": 3,
+   "weight_kg": 120,
+   "cargo": "general",
+   "window_end_min": 680
+  },
+  {
+   "id": "O21",
+   "location": "L14",
+   "vehicle": "T5",
+   "priority": 1,
+   "weight_kg": 47,
+   "cargo": "general",
+   "window_end_min": 693
+  },
+  {
+   "id": "O22",
+   "location": "L19",
+   "vehicle": "T5",
+   "priority": 2,
+   "weight_kg": 84,
+   "cargo": "general",
+   "window_end_min": 706
+  },
+  {
+   "id": "O23",
+   "location": "L19",
+   "vehicle": "T5",
+   "priority": 3,
+   "weight_kg": 121,
+   "cargo": "general",
+   "window_end_min": 719
+  },
+  {
+   "id": "O24",
+   "location": "L8",
+   "vehicle": "T6",
+   "priority": 1,
+   "weight_kg": 48,
+   "cargo": "hazmat",
+   "window_end_min": 732
+  },
+  {
+   "id": "O25",
+   "location": "L13",
+   "vehicle": "T6",
+   "priority": 2,
+   "weight_kg": 85,
+   "cargo": "general",
+   "window_end_min": 745
+  },
+  {
+   "id": "O26",
+   "location": "L13",
+   "vehicle": "T6",
+   "priority": 3,
+   "weight_kg": 122,
+   "cargo": "general",
+   "window_end_min": 758
+  },
+  {
+   "id": "O27",
+   "location": "L18",
+   "vehicle": "T6",
+   "priority": 1,
+   "weight_kg": 49,
+   "cargo": "chilled",
+   "window_end_min": 771
+  },
+  {
+   "id": "O28",
+   "location": "L17",
+   "vehicle": "T6",
+   "priority": 2,
+   "weight_kg": 86,
+   "cargo": "general",
+   "window_end_min": 604
+  },
+  {
+   "id": "O29",
+   "location": "L16",
+   "vehicle": "T6",
+   "priority": 3,
+   "weight_kg": 123,
+   "cargo": "hazmat",
+   "window_end_min": 617
+  },
+  {
+   "id": "O30",
+   "location": "L16",
+   "vehicle": "T6",
+   "priority": 1,
+   "weight_kg": 50,
+   "cargo": "general",
+   "window_end_min": 630
+  }
+ ]
+}
